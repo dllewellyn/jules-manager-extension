@@ -1,0 +1,11 @@
+{
+  "name": "jules-manager",
+  "version": "1.0.0",
+  "description": "An extension to manage, unblock, and coordinate Jules coding agents via the REST API.",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.23.0",
+    "zod": "^3.22.4"
+  }
+}
