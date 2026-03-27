@@ -1,0 +1,35 @@
+---
+title: Welcome to Jules Manager
+description: Manage, unblock, and coordinate your Jules coding agents.
+template: splash
+hero:
+  tagline: The ultimate orchestrator for your autonomous coding agents.
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: Introduction
+      link: /introduction/
+      icon: right-arrow
+    - text: Quickstart
+      link: /quickstart/
+      icon: rocket
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Key Features
+
+<CardGrid stagger>
+	<Card title="Unblock Agents" icon="pencil">
+		Automatically diagnose and resolve agent blockers by providing needed context or direction.
+	</Card>
+	<Card title="Review & Approve" icon="approve-check-circle">
+		Seamlessly review implementation plans and approve them for execution.
+	</Card>
+	<Card title="Ensure Closure" icon="document">
+		Never miss a Pull Request. Automatically trigger PR creation for completed tasks.
+	</Card>
+	<Card title="Multi-Agent Coordination" icon="setting">
+		Prevent agent overlap and ensure efficient parallel development.
+	</Card>
+</CardGrid>
