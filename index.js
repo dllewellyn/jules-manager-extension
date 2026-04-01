@@ -4,7 +4,7 @@ import { z } from 'zod';
 
 const server = new McpServer({
   name: 'jules-manager-server',
-  version: '1.0.0',
+  version: '1.1.0',
 });
 
 const API_BASE = 'https://jules.googleapis.com/v1alpha';

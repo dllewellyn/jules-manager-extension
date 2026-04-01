@@ -11,7 +11,7 @@ When working with multiple autonomous agents like Jules, coordination becomes es
 
 - **Unblock Agents**: Quickly understand why an agent is waiting for feedback and provide the necessary direction.
 - **Review & Approve**: Monitor implementation plans and approve them to move from planning to execution.
-- **Ensure Closure**: Automatically trigger Pull Request creation once a task is marked as completed.
+- **Ensure Closure & PR Review**: Automatically trigger Pull Request creation once a task is marked as completed, and seamlessly integrate LLM-evaluated PR comments back into the agent's workflow.
 - **Balance Workload**: Coordinate multiple agents to prevent them from overlapping on the same files or directories.
 
 ## How it Works

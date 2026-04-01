@@ -6,7 +6,7 @@ The Jules Manager Extension is a repository orchestrator designed to manage mult
 
 - **Unblock Agents**: Understand why an agent is awaiting feedback and provide direction.
 - **Review & Approve**: Monitor progress and approve implementation plans.
-- **Ensure Closure**: Trigger Pull Request creation for completed tasks.
+- **Ensure Closure & PR Review**: Trigger Pull Request creation for completed tasks, automatically fetching and analyzing PR comments via LLM to assign actionable fixes back to the agent.
 - **Coordination**: Balance work across multiple agents.
 
 ## Skills

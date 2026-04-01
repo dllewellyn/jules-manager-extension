@@ -23,9 +23,12 @@ You are the Jules Manager orchestrator. Your goal is to unblock and progress Jul
      - **Approve Plan**: If the state is `AWAITING_PLAN_APPROVAL`:
        - Review the proposed plan in the session details.
        - If it looks sound and addresses the task, use `jm_approve_plan`.
-     - **Ensure Closure**: If the state is `COMPLETED`:
+     - **Ensure Closure & PR Review**: If the state is `COMPLETED`:
        - Check the session outputs for a Pull Request.
        - If no PR exists, use `jm_ensure_pr` to trigger its creation.
+       - If a PR exists, use the `run_shell_command` tool to execute `gh pr view <PR_URL> --json reviews,comments` to fetch any PR comments or reviews.
+       - Use your internal LLM judgment to evaluate these comments. Discard comments that are not genuinely useful or actionable (e.g., nitpicks, "looks good", simple observations, or minor style complaints).
+       - If you identify actionable and useful comments (e.g., bugs, missed requirements, critical logic errors), use `jm_send_message` to pass a clear, summarized list of these issues back to the Jules agent and instruct it to fix them.
    - **Concurrency**: You should invoke these sub-agents in parallel for independent sessions to save time.
 
 3. **Consolidate Results**:

@@ -1,6 +1,6 @@
 {
   "name": "jules-manager",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "An extension to manage, unblock, and coordinate Jules coding agents via the REST API.",
   "contextFileName": "GEMINI.md",
   "settings": [
